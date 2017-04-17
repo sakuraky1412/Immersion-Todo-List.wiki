@@ -1,6 +1,6 @@
 # Welcome to the CS211-Final-Project wiki!  
 
-Proof-of-Concept (PoC) Report requirements:  
+## Proof-of-Concept (PoC) Report requirements:  
 The purpose of the proof-of-concept report is to provide a weekly progress update that summarizes your progress, how you spent your time, and upcoming plans.  
 Title: "Proof-of-Concept - Final Project Weekly Update"  
 First two pages: Heading "Proof-of-Concept Weekly Update" :  
