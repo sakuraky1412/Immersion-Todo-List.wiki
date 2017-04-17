@@ -1,3 +1,5 @@
+
+***
 # Welcome to the CS211-Final-Project wiki!  
 
 ## Proof-of-Concept (PoC) Report requirements:  
@@ -10,3 +12,4 @@ Subheading "PoC Next Weeks Plan" - Bulleted milestones for next week
 Subheading: "PoC Screenshots" - Include screen captures of your running Proof-of-Concept application. If screenshots do not apply, please seek instructor guidance.  
 Updated schedule and milestones  
 Please submit as a single PDF  
+***
