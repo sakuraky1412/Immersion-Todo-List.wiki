@@ -28,7 +28,7 @@ What was hard?
 What was most interesting?
 Describe possible directions for future work
 ## Append the following documents:
-Updated schedule and milestones
-PoC Update
-Proposal
-Please submit as a single PDF
+Updated schedule and milestones  
+PoC Update  
+Proposal  
+Please submit as a single PDF  
